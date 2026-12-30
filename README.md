@@ -1,8 +1,8 @@
 # Hi, I'm Ashley
 
-I'm a healthcare data analyst in New York with a master's in Biomedical Data Science & AI from Mount Sinai. I use SQL and Python to turn large datasets into findings people can act on.
+I'm a data analyst in New York with a master's in Biomedical Data Science & AI from Mount Sinai. I use SQL, Python and machine learning to turn large datasets into findings people can act on.
 
-**I'm looking for data analyst roles at hospitals and healthcare organizations in New York.**
+**I'm open to data analyst and data science roles in any industry.**
 
 ## Projects
 
